@@ -1,0 +1,4 @@
+project_id = "ivpqlvtqmdmylywugokh"
+
+[functions.generate-scam-scenario]
+verify_jwt = false
